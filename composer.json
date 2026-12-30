@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/csv_process",
-    "version": "3.0.0",
     "type": "elgg-plugin",
     "description": "Provides an interface for uploading/processing CSVs with custom callbacks for other plugins",
     "homepage": "https://github.com/hypeJunction/csv_process",
